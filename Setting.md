@@ -4,7 +4,7 @@ _Voyage_ is set in a **retro-futuristic steampunk** world where humanity is expl
 
 ## Key Events
 
-* The timeline of the world of _Voyage_ follows our own one all the way to roughly the 1870s (the _Belle Époque_), where long-lasting global peace and rapid technological development sees many nations enter a "golden age" of sorts.
+* The timeline of the world of _Voyage_ follows our own all the way to roughly the 1870s (the _Belle Époque_), where long-lasting global peace and rapid technological development sees many nations enter a "golden age" of sorts.
 * In the 1870s(_? TBD: exact reference from literature_), the events of [From the Earth to the Moon](https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon) take place and **humanity reaches space** for the first time. This is the first mandatory difference that marks the diversion of our timelines.
 * In the following decade or two, the spaceship-cannon technology is developed further to allow for larger projectiles and more passengers (or cargo), with other large world powers besides the U.S. building their own.
 * _(Optional)_ in the next decade, a **space elevator** is built by the United States that makes travel to space much more affordable and thus available to the masses. While _Columbiad_ style projectiles are still in use, the elevator(s) are quickly taking over and more are being built around the world
