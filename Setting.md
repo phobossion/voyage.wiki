@@ -51,6 +51,8 @@ In the industrial alternate reality, many tools would also be developed that mak
 
 Probably the second most "surreal" technology would be **genetic modification** and **creature control using electricity**. The idea of using electricity to give "orders" to a creature, resulting in a **half-organic, half-mechanical hybrids** is fully realized in our universe, providing a rich source of high-level abominations to fight. _This needs to be developed further, especially in connection with extra-terrestrial life._
 
+Related to that is the idea of **robots**. Fully autonomous mechanicals would have to be quite primitive or perhaps controlled by a central computer using a radio, as the technology for fitting complex logical clockwork into a robot-sized machine just isn't there. This aspect could potentially supplement the _hybrid_ technology by providing a fully mechanical platform that would be enhanced by organic parts, rather than vice versa.
+
 ### Interactive Technology
 
 _TODO move this section to Gameplay_
