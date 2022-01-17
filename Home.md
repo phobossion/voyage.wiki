@@ -17,3 +17,4 @@ The project is currently in its **reference collecting** and **prototyping** pha
 * [Inspiration](Inspiration) - our references and how we relate to them
 * [Setting](Setting) - the world & its lore in detail
 * [Story](Story) - overview of the game's story
+* [Gameplay](Gameplay) - how the game is played
