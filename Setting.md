@@ -25,3 +25,8 @@ In general, the year **2000** is often seen in Victorian references(_TBD_) as an
 
 ## Technology
 
+Of course, for a **steampunk** setting, the core technology is **mechanical** in nature, with **steam** being the main means of transfer of energy. Burning of fuel is slowly being made obsolete by the **early 1900s discovery of radioactivity** and **1930s discovery of nuclear fission**. By the time of the events of _Voyage_, nuclear energy is well known and used in cutting-edge ships and equipment, although traditional fuel-burning "steamers" are still abundant.
+
+Other steampunk technologies in wide use are **gun powder** and **gun cotton** (perhaps upgraded with more efficient processes), **mechanical computers** (the most prominent being the [Babbage Engine](https://en.wikipedia.org/wiki/Analytical_Engine)) and **flywheels** that are used to store massive amounts of energy. **Compressed air** is also featured prominently, as means of powering short distance craft, powderless guns and breathing sets.
+
+**Electricity** is the basis of a growing number of technological advancements of the era. The likes of **Edison** and **Tesla** are part of our alternate history and so **electric motors, lighting, turbines** and such are widely available and used. **Vacuum tubes** and related technologies such as **radio**, **voice recording**, **telephone** etc. are also known as more cutting-edge technologies. However, [Vacuum-tube Computers](https://en.wikipedia.org/wiki/List_of_vacuum-tube_computers) would not be discovered, or alternatively found by the player as "currently researched tech" in some high-security lab.
