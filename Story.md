@@ -55,3 +55,7 @@ _The PC pursues Nemo, eventually learning the location of the Captain's own work
 * The PC could talk Nemo out of committing atrocities, perhaps by pointing out how many will actually die (perhaps the PC needs to learn about the effects of radioactive fallout and what long-term effects it would have, not just on the Captain's target, but even in other countries). This will result in Nemo committing suicide.
 * The PC could get convinced by Nemo and letting him nuke Earth. This would likely trigger a "bad ending" where an apocalyptic situation would see many people die as a result of this action. In the end, Nemo will probably still commit suicide.
 * If the PC fails in persuasion, he will have to attack Nemo and face him and an army of his mechanicals. The encounter can be made easier by previously "hacking" into the Nautilus(not) and modifying the defense robots' behavior.
+
+## Ending
+
+Regardless of the outcome of the final engagement, the game gives the player a rundown of all the locations he visited and what happened to them based on his actions there, ala _Fallout_. There should be a reasonable variety of outcomes available for each location, taking into consideration the player's final actions during the engagement with Nemo.
