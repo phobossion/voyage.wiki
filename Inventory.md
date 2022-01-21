@@ -17,5 +17,5 @@ In games with [companion characters](Companions), this is often less of an issue
 Since _Voyage_ features rich [crafting](Crafting) elements and limited or no access to [companions](Companions) (_TBD_), the game is currently designed with an **unlimited inventory**. Players can pick up as much stuff as they want and carry it around without any negative effects from encumbrance. This frees the players to explore and loot everything, but comes with its own set of challenges. There are a few complementary mechanics that aim to address the biggest problems created by this design decision:
 
 * Limited vendor funds (prevents players from converting loot into infinite currency) - see [Economy](Economy)
-* Items breaking down (high-value loot like weapons is often in unusable condition and only provides parts for crafting)
+* Items breaking down (high-value loot from defeated enemies (e.g. weapons) is often in unusable condition and only provides parts for crafting)
 * _TBD_
