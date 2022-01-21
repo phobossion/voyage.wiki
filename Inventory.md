@@ -4,7 +4,7 @@ The player character has access to an inventory for storing items found during g
 
 ## Capacity
 
-First, let's discuss inventory capacity. Most role-playing games _limit_ their inventory capacity, usually by _carry weight_ (often based on the character's _Strength_ attribute) and sometimes also by _space_, in case the inventory is represented as a 2D grid with limited number of cells (_Diablo_, _Arcanum_, most MMORPGs...). This has the following effects on the game:
+First, let's discuss inventory capacity. Most role-playing games _limit_ their inventory capacity, usually by _carry weight_ (often based on the character's _Strength_ attribute) and sometimes also by _space_, in case the inventory is represented as a 2D grid with a limited number of cells (_Diablo_, _Arcanum_, most MMORPGs...). This has the following effects on the game:
 
 * Increased RPG "realism" - a weak character isn't able to carry as much as a strong one.
 * More control over the game's economy - if the player can't just loot everything and dump it at a vendor, the amount of money they can make in the game is limited. The player also has to decide which items are worth taking (usually by estimating the weight/price ratio of items).
