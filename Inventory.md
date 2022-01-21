@@ -14,7 +14,7 @@ However, it also has a strong _negative_ effect in that the inventory management
 
 In games with [companion characters](Companions), this is often less of an issue as many individual inventories are available. However, it can (and usually does) force the player to take on companions that they don't want, just for the sake of offloading some of their encumbrance.
 
-Since _Voyage_ features rich [crafting](Crafting) elements and limited or no access to [companions](Companions) (_TBD_), the game is currently designed with an **unlimited inventory**. Players can pick up as much stuff as they want and carry it around without any negative effects from encumbrance. This frees the players to explore and loot everything, but comes with its own set of challenges. There are a few complementary mechanics that aim to address the biggest problems this design decision creates:
+Since _Voyage_ features rich [crafting](Crafting) elements and limited or no access to [companions](Companions) (_TBD_), the game is currently designed with an **unlimited inventory**. Players can pick up as much stuff as they want and carry it around without any negative effects from encumbrance. This frees the players to explore and loot everything, but comes with its own set of challenges. There are a few complementary mechanics that aim to address the biggest problems created by this design decision:
 
 * Limited vendor funds (prevents players from converting loot into infinite currency) - see [Economy](Economy)
 * Items breaking down (high-value loot like weapons is often in unusable condition and only provides parts for crafting)
